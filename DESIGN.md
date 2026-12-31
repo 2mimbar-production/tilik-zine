@@ -18,3 +18,5 @@
 - **Teks di atas jingga, kuning, toska:** selalu `--ink`. Putih hanya di atas biru dan ink.
 - **Mata:** ciri khas Tilik. Dipakai di logo dan ilustrasi, melirik ke kiri (masa lalu) lalu ke kanan (zaman ini).
 - **Isi zine** punya gaya masing-masing dan tidak mengikuti sistem ini.
+- **Tanda tangan Bin Waris** (`aset/tanda-tangan-bin-waris.svg`, versi putih untuk latar gelap): cap penulis. Selalu ada di halaman penutup tiap zine, di bawah pengantar beranda, dan di kartu penulis. Jangan dimiringkan, diberi garis tepi, atau diwarnai selain ink dan putih.
+- **Logo 2Mimbar** (`aset/2mimbar-*.svg`): hanya di kaki laman, putih di atas ink, bersama kalimat "Laman ini disajikan untuk Anda oleh Media 2 Mimbar".
