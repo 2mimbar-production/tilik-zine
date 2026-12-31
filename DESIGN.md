@@ -6,9 +6,9 @@
 |---|---|---|
 | `--ink` | #14181F | teks, garis tepi, bayangan, tombol utama |
 | `--kertas` | #FFF2F6 | latar halaman |
-| `--jingga` | #FF6433 | label logo, blok makna Tilik |
-| `--kuning` | #FFC116 | rak zine ganjil, tombol kembali |
-| `--toska` | #06C9B0 | rak zine genap |
+| `--jingga` | #FF6433 | label logo, blok makna Tilik, rak zine ke-2, 5, 8 |
+| `--kuning` | #FFC116 | rak zine ke-1, 4, 7, tombol kembali |
+| `--toska` | #06C9B0 | rak zine ke-3, 6, 9 |
 | `--biru` | #1C48E8 | kartu penulis (teks putih), fokus keyboard |
 | `--muda`, `--krem` | #FFE4DC, #FFF3C9 | kotak "Yang ditilik", "Untuk zaman ini" |
 
