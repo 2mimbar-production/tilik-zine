@@ -22,11 +22,11 @@ header{padding-block:clamp(26px,5vw,56px) clamp(28px,4vw,48px);display:grid;gap:
 .idle .pu{animation:lihat 9s ease-in-out infinite}.ed{transform-box:fill-box;transform-origin:center;animation:kedip 6s infinite}
 @keyframes lihat{0%,40%{transform:translate(-14px,3px)}48%,72%{transform:translate(14px,4px)}80%,100%{transform:translate(-14px,3px)}}
 @keyframes kedip{0%,94%,100%{transform:none}97%{transform:scaleY(.08)}}
-.cap{display:block;width:190px;height:auto;margin-top:12px}header p{font-size:clamp(19px,2.2vw,23px);line-height:1.4;max-width:24em}
+.cap{display:inline-block;height:2.2em;width:auto;vertical-align:baseline;margin:-.8em 0 -.79em .1em}header p{font-size:clamp(19px,2.2vw,23px);line-height:1.4;max-width:24em}
 @media(min-width:860px){header{grid-template-columns:1.25fr 1fr}}
 </style>
 <header class="w"><h1><svg class="logo idle" viewBox="14 8 604 274" role="img" aria-label="Tilik Zine"><path d="M62 50V206Q62 248 104 248H132M14 142H132M190 142V270M290 8V270M390 142V270M490 8V270M496 208L588 132M528 178L596 272"/><g class="ed"><circle class="eye" cx="190" cy="66" r="40"/><circle class="pu" cx="190" cy="66" r="19"/></g><g class="ed"><circle class="eye" cx="390" cy="66" r="40"/><circle class="pu" cx="390" cy="66" r="19"/></g><g transform="rotate(-7 566 62)"><rect x="520" y="40" width="94" height="52" rx="13" fill="var(--ink)"/><rect x="520" y="34" width="94" height="52" rx="13" fill="var(--jingga)" stroke="var(--ink)" stroke-width="4"/><text x="567" y="70" text-anchor="middle" font-size="31" font-weight="800" fill="var(--ink)">zine</text></g></svg></h1>
-<p>Melihat kembali literatur masa lalu untuk memahami zaman ini. Kumpulan zine interaktif tulisan<img class="cap" src="aset/tanda-tangan-bin-waris.svg" alt="Bin Waris." width="1615" height="680"></p></header>
+<p>Melihat kembali literatur masa lalu untuk memahami zaman ini. Kumpulan zine interaktif <span style="white-space:nowrap">tulisan <img class="cap" src="aset/tanda-tangan-bin-waris.svg" alt="Bin Waris." width="1615" height="680"></span></p></header>
 <style>
 #etalase{display:grid;gap:clamp(24px,4vw,44px);padding-block:4px clamp(44px,7vw,84px)}
 .z{display:grid}.rak{background:var(--kuning);padding:34px 20px 40px;display:grid;place-items:center;border-bottom:var(--garis)}.z:nth-child(3n+2) .rak{background:var(--jingga)}.z:nth-child(3n) .rak{background:var(--toska)}
@@ -62,13 +62,13 @@ dl{margin:22px 0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(
 <style>
 #penulis{padding-block:clamp(44px,7vw,88px)}#penulis .kartu{background:var(--biru);color:#fff;display:grid}
 #penulis blockquote{margin:0;font-size:clamp(25px,3.6vw,38px);line-height:1.2;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
-#penulis .t{padding:clamp(26px,4vw,48px) clamp(20px,4vw,48px);align-self:center}#penulis img{display:block;width:min(62vw,250px);height:auto;margin-top:26px}
+#penulis .t{padding:clamp(26px,4vw,48px) clamp(20px,4vw,48px);align-self:center}#penulis img{display:block;width:min(62vw,250px);height:auto;margin:0 0 24px -4px}
 #penulis svg{display:block;width:100%;max-width:400px;margin:0 auto;align-self:end}.kt{animation:tari 2.4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}.kt:nth-child(2n){animation-direction:alternate-reverse}
 @keyframes tari{from{transform:rotate(-9deg)}to{transform:rotate(9deg) translateY(-8px)}}
 @media(min-width:760px){#penulis .kartu{grid-template-columns:6fr 5fr}}
 footer{background:var(--ink);color:#fff;padding-block:34px;display:flex;flex-wrap:wrap;gap:18px 24px;align-items:center;font-weight:700}.dua{display:flex;align-items:center;gap:12px;flex:none}.dua img{display:block;height:46px;width:auto}.dua img+img{height:22px}footer p{max-width:24em;line-height:1.4}footer>span{margin-left:auto}@media(max-width:759px){footer>span{margin-left:0;width:100%}}
 </style>
-<section id="penulis" class="w" aria-label="Tentang penulis"><div class="kartu"><div class="t"><blockquote>Aku adalah penulis yang melekat di tanganku pena, menumpuk di depanku kertas, dan menari di kepalaku kata.</blockquote><img src="aset/tanda-tangan-bin-waris-putih.svg" alt="Bin Waris" width="1615" height="680"></div>
+<section id="penulis" class="w" aria-label="Tentang penulis"><div class="kartu"><div class="t"><img src="aset/tanda-tangan-bin-waris-putih.svg" alt="Bin Waris" width="1615" height="680"><blockquote>Aku adalah penulis yang melekat di tanganku pena, menumpuk di depanku kertas, dan menari di kepalaku kata.</blockquote></div>
 <svg viewBox="0 0 400 340" aria-hidden="true" stroke="#14181F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
 <g font-family="Montserrat,sans-serif" font-weight="800" font-size="58" text-anchor="middle" paint-order="stroke"><text class="kt" x="76" y="92" fill="#FFC116">k</text><text class="kt" x="148" y="62" fill="#06C9B0">a</text><text class="kt" x="222" y="84" fill="#fff">t</text><text class="kt" x="294" y="60" fill="#FF6433">a</text></g>
 <path d="M52 344L46 316L64 292H352L362 316L356 344Z" fill="#fff"/><path d="M58 292L50 268L344 256L356 292Z" fill="#fff"/><path d="M62 268L74 240L362 246L350 268Z" fill="#FFF3C9"/><path d="M66 240L60 214L338 206L352 240Z" fill="#fff"/><path d="M78 212L86 128L322 122L334 208Z" fill="#fff"/>
