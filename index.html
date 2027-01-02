@@ -70,9 +70,9 @@ h1,h2,h3,blockquote{font-weight:800;letter-spacing:-.03em;text-wrap:balance}h2{f
 
 /* Penulis */
 #penulis{padding-block:var(--sela)}#penulis .sapuan{stroke:var(--biru)}#penulis .kartu{margin:20px 6px 0 0;background:var(--biru);color:#fff;display:grid;overflow:hidden}
-.potret{display:block;width:100%;height:auto;aspect-ratio:10/8.3;object-fit:cover;object-position:50% 20%;border-bottom:var(--garis)}#penulis .t{padding:22px 20px 26px}.ttd{display:block;width:150px;height:auto;margin:0 0 12px -4px}
+.potret{display:block;width:100%;height:auto;background:var(--kuning);border-bottom:var(--garis)}.terbang text{font:800 74px Montserrat,sans-serif;letter-spacing:-.03em;text-anchor:middle;stroke:var(--ink);stroke-width:15;stroke-linejoin:round;paint-order:stroke}#penulis .t{padding:22px 20px 26px}.ttd{display:block;width:150px;height:auto;margin:0 0 12px -4px}
 #penulis blockquote{font-size:clamp(21px,2.5vw,31px);line-height:1.24;letter-spacing:-.02em}.kutip{display:block;width:32px;height:25px;margin-bottom:8px;fill:var(--toska)}
-@media(min-width:760px){#penulis .kartu{grid-template-columns:1fr 1fr}.potret{height:100%;border-bottom:0;border-right:var(--garis)}#penulis .t{padding:40px;align-self:center}.ttd{width:200px;margin-bottom:18px}}
+@media(min-width:760px){#penulis .kartu{grid-template-columns:1fr 1fr}.potret{height:100%;min-height:100%;border-bottom:0;border-right:var(--garis)}#penulis .t{padding:40px;align-self:center}.ttd{width:200px;margin-bottom:18px}}
 
 /* Kaki laman */
 footer{background:var(--ink);color:#fff;padding-block:36px;display:grid;justify-items:center;gap:14px;text-align:center;font-size:15px}.dua{display:flex;align-items:center;gap:10px}.dua img{display:block;height:36px;width:auto}.dua img+img{height:18px}
@@ -114,7 +114,7 @@ iframe{flex:1;border:0;width:100%;min-height:0}body.buka{overflow:hidden}
 <li><span class="g"><svg viewBox="0 0 90 76" aria-hidden="true"><path d="M34 50Q36 20 78 4Q80 28 58 40Q50 46 38 48"/><path d="M30 58Q42 30 70 12M46 34L44 24M54 27L54 17M50 36L62 36" fill="none"/><path d="M14 54H46V60L52 64V74H8V64L14 60Z"/><path d="M10 67H50V73H10Z" fill="#14181F"/></svg></span><h3>Bin Waris</h3><p>Penulis semua zine di Tilik.</p></li>
 <li><span class="g"><img src="aset/2mimbar-ikon-putih.svg" alt=""></span><h3>Media 2 Mimbar</h3><p>Penyaji laman ini untuk Anda.</p></li></ul></section>
 
-<section id="penulis" class="w"><h2>Siapa Bin Waris?<svg class="sapuan" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 10Q60 4 197 3Q120 7 60 11"/></svg></h2><div class="kartu"><img class="potret" src="aset/bin-waris.webp" alt="Ilustrasi Bin Waris berkacamata, duduk membaca buku di mejanya" width="1000" height="914" loading="lazy"><div class="t"><img class="ttd" src="aset/tanda-tangan-bin-waris-putih.svg" alt="Bin Waris" width="1615" height="680"><svg class="kutip" viewBox="0 0 44 34" aria-hidden="true"><path d="M18 2Q10 6 10 14H19V32H1V16Q1 4 15 0ZM42 2Q34 6 34 14H43V32H25V16Q25 4 39 0Z"/></svg><blockquote>Aku adalah penulis yang melekat di tanganku pena, menumpuk di depanku kertas, dan menari di kepalaku kata.</blockquote></div></div></section>
+<section id="penulis" class="w"><h2>Siapa Bin Waris?<svg class="sapuan" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 10Q60 4 197 3Q120 7 60 11"/></svg></h2><div class="kartu"><svg class="potret" viewBox="0 0 1000 960" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustrasi Bin Waris berkacamata, duduk membaca buku di mejanya, dengan kata-kata beterbangan"><image href="aset/bin-waris.webp" y="96" width="1000" height="914"/><g class="terbang"><text fill="#fff">kata</text><text fill="#FF6433">pena</text><text fill="#06C9B0">kertas</text><text fill="#FF6433">kata</text><text fill="#fff">zaman</text><text fill="#06C9B0">syair</text><text fill="#fff">kata</text><text fill="#FF6433">buku</text></g><g id="kepala"><image href="aset/bin-waris-kepala.webp" x="340" y="116" width="340" height="480"/></g></svg><div class="t"><img class="ttd" src="aset/tanda-tangan-bin-waris-putih.svg" alt="Bin Waris" width="1615" height="680"><svg class="kutip" viewBox="0 0 44 34" aria-hidden="true"><path d="M18 2Q10 6 10 14H19V32H1V16Q1 4 15 0ZM42 2Q34 6 34 14H43V32H25V16Q25 4 39 0Z"/></svg><blockquote>Aku adalah penulis yang melekat di tanganku pena, menumpuk di depanku kertas, dan menari di kepalaku kata.</blockquote></div></div></section>
 
 <footer class="w"><div class="dua"><img src="aset/2mimbar-ikon-putih.svg" alt=""><img src="aset/2mimbar-nama-putih.svg" alt="2Mimbar"></div><p>Laman ini disajikan untuk Anda oleh <span style="white-space:nowrap">Media 2 Mimbar</span></p></footer>
 
@@ -134,5 +134,19 @@ addEventListener('hashchange',route);route();
 addEventListener('keydown',esc);
 if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){const l=$('.logo');addEventListener('pointermove',e=>{l.classList.remove('idle');const q=l.getBoundingClientRect(),x=e.clientX-q.left-q.width*.46,y=e.clientY-q.top-q.height*.22,d=Math.hypot(x,y)||1,k=Math.min(16,d/10);l.style.setProperty('--x',x/d*k+'px');l.style.setProperty('--y',y/d*k+'px')})}
 
+// Potret Bin Waris: kepala mengikuti baris bacaan dan kata terbang dari bukunya, digerakkan oleh guliran
+const pt=$('.potret'),kp=$('#kepala'),kt=[...document.querySelectorAll('.terbang text')],tenang=matchMedia('(prefers-reduced-motion:reduce)');
+const gambar=p=>{
+// Satu baris: kepala menyapu pelan ke kanan, lalu kembali cepat ke awal baris berikutnya
+const b=p*4,l=b%1,x=l<.78?l/.78:1-(l-.78)/.22,h=x*x*(3-2*x);
+kp.setAttribute('transform',`translate(${(h*12-6).toFixed(2)} ${(6+p*8).toFixed(2)}) rotate(${(4-h*7).toFixed(2)} 490 536)`);
+kt.forEach((e,i)=>{const t=(p*1.7+i/kt.length)%1,a=i%2?1:-1,u=1-t,jauh=285+(i*37)%70,
+x=u*u*(560+a*60)+2*u*t*(500+a*(jauh+40))+t*t*(500+a*jauh),y=u*u*760+2*u*t*470+t*t*-40;
+e.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(a*(t*26-12)+Math.sin(t*9+i)*7).toFixed(1)}) scale(${(.35+Math.min(1,t*1.9)*.65).toFixed(3)})`);
+e.setAttribute('opacity',Math.min(1,t*7,u*9).toFixed(2))})};
+let kini=null,jalan=0;const tuju=()=>{const r=pt.getBoundingClientRect();return Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight+r.height)))};
+const langkah=()=>{const t=tuju(),d=t-kini;kini=Math.abs(d)<.0004?t:kini+d*.14;gambar(kini);jalan=kini==t?0:requestAnimationFrame(langkah)};
+const mulai=()=>{if(tenang.matches){gambar(.5);return}if(!jalan&&kini!=tuju())jalan=requestAnimationFrame(langkah)};
+kini=tuju();gambar(tenang.matches?.5:kini);addEventListener('scroll',mulai,{passive:true});addEventListener('resize',mulai);
 }</script></body></html>
 
