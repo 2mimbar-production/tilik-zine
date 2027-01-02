@@ -11,10 +11,10 @@ Sistem ini berlaku untuk beranda dan bingkai ruang baca.
 | `--ink` | #14181F | teks, garis, bayangan, tombol utama, kaki laman |
 | `--kertas` | #FFF2F6 | latar halaman |
 | `--putih` | #FFFFFF | badan kartu, tombol kedua |
-| `--kuning` | #FFC116 | pembuka (stabilo judul, lingkaran foto), zine terbaru, latar potret Bin Waris, favicon |
-| `--jingga` | #FF6433 | label, rak, bayangan tombol utama, ikon peran, buku di ilustrasi |
-| `--toska` | #06C9B0 | rak, ikon peran, sapuan kuas, tanda kutip, bentuk hiasan |
-| `--biru` | #1C48E8 | kartu penulis (teks putih), rak, ikon peran, fokus keyboard |
+| `--kuning` | #FFC116 | pembuka (stabilo judul, lingkaran foto), zine terbaru, latar potret Bin Waris, petikan zine terbaru, favicon |
+| `--jingga` | #FF6433 | label, rak, bayangan tombol utama, petikan, buku di ilustrasi |
+| `--toska` | #06C9B0 | rak, petikan, sapuan kuas, tanda kutip, bentuk hiasan |
+| `--biru` | #1C48E8 | kartu penulis (teks putih), rak, fokus keyboard |
 
 - **Rak di daftar** bergilir otomatis: jingga, toska, biru. Kuning tidak ikut, supaya tetap berarti "zine terbaru".
 - **Teks di atas jingga, kuning, toska:** selalu `--ink`. Putih hanya di atas biru dan ink.
@@ -39,7 +39,7 @@ Sistem ini berlaku untuk beranda dan bingkai ruang baca.
 
 ## Hierarki
 
-Urutan perhatian: makna Tilik, zine terbaru, zine lain, penulis, lalu keterangan peran. Setiap tambahan harus menjaga urutan ini.
+Urutan perhatian: makna Tilik, zine terbaru, zine lain, petikan, lalu penulis. Setiap tambahan harus menjaga urutan ini.
 
 | Teks | Desktop | Ponsel |
 |---|---|---|
@@ -57,7 +57,7 @@ Beranda hanya digulir ke bawah: tanpa menu, tanpa kartu geser. Menggeser halaman
 2. **Pembuka:** makna Tilik sebagai judul dan nama Bin Waris, tanpa tombol. Di ponsel 390x760, tepi kartu sorotan harus mengintip di bawah foto supaya orang terus menggulir.
 3. **Sorotan** (`.sorot`): satu zine terbaru.
 4. **Zine lainnya** (`#lain`): tersusun ke bawah, urut dari yang terbaru. Satu kolom di ponsel, dua di desktop.
-5. **Di balik Tilik:** Tilik rumahnya, Bin Waris penulisnya, Media 2 Mimbar penyajinya. Kartu putih datar, bukan tautan; warnanya hanya di ikon.
+5. **Dari dalam zine** (`#petikan`): tiga kalimat pendek Bin Waris dari zine yang berbeda, dikutip apa adanya. Setiap kartu membuka zine asalnya. Jangan lebih dari tiga; kalau zine bertambah, ganti salah satunya. Jangan menulis kalimat keterangan yang dibuat-buat di sini.
 6. **Siapa Bin Waris?** Potret, tanda tangan, dan kutipan penulis.
 7. **Kaki laman:** logo 2Mimbar dan satu kalimat penyaji, di tengah, tanpa hiasan.
 
@@ -72,7 +72,7 @@ Beranda hanya digulir ke bawah: tanpa menu, tanpa kartu geser. Menggeser halaman
 - **Mata:** ciri khas Tilik. Dipakai di logo, favicon, dan ilustrasi, melirik ke kiri (masa lalu) lalu ke kanan (zaman ini).
 - **Tanda tangan Bin Waris** (`aset/tanda-tangan-bin-waris.svg`, versi putih untuk latar gelap): cap penulis. Selalu ada di halaman penutup tiap zine, dan di kartu penulis beranda. Jangan dimiringkan, diberi garis tepi, atau diwarnai selain ink dan putih.
 - **Potret Bin Waris** (`aset/bin-waris.webp`): ilustrasi garis di atas kuning. Hanya untuk memperkenalkan penulis. Untuk geraknya ada dua lapisan, `bin-waris-badan.webp` dan `bin-waris-kepala.webp`, yang baru tampil kalau keduanya termuat. Kalau gambarnya diganti, pakai nama berkas baru supaya tidak tercampur dengan simpanan browser.
-- **Logo 2Mimbar** (`aset/2mimbar-*.svg`): di kaki laman, putih di atas ink, bersama kalimat "Laman ini disajikan untuk Anda oleh Media 2 Mimbar". Ikonnya saja boleh dipakai dalam warna ink di kartu peran.
+- **Logo 2Mimbar** (`aset/2mimbar-*.svg`): di kaki laman, putih di atas ink, bersama kalimat "Laman ini disajikan untuk Anda oleh Media 2 Mimbar".
 - **Favicon:** `aset/favicon.svg` dan `aset/apple-touch-icon.png` (180x180).
 - **Gambar pratinjau:** `aset/pratinjau.png` (1200x630), berisi logo, kalimat makna, dan foto halftone.
 - **Isi zine dan versi buku** punya gaya masing-masing dan tidak mengikuti sistem ini.
