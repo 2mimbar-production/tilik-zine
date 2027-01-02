@@ -87,7 +87,7 @@ footer{background:var(--ink);color:#fff;padding-block:36px;display:grid;justify-
 /* Ruang baca */
 #baca{position:fixed;inset:0;z-index:9;background:var(--ink);display:flex;flex-direction:column}#baca[hidden]{display:none}
 #baca div{display:flex;align-items:center;gap:12px;height:60px;padding:0 12px;background:var(--kertas);border-bottom:var(--garis);font-size:15px}
-#baca .btn{min-height:44px;padding:0 14px;gap:10px;margin-top:-4px;border-radius:10px;flex:none}#baca svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}#baca span{margin-left:auto;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#baca .btn{min-height:44px;padding:0 14px;gap:10px;margin-top:-4px;border-radius:10px;flex:none}#baca svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}#baca span{margin-left:auto;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}@media(max-width:379px){#baca span{visibility:hidden}}
 iframe{flex:1;border:0;width:100%;min-height:0}body.buka{overflow:hidden}
 </style></head><body>
 <div id="atas" class="w"><a href="#etalase" aria-label="Tilik Zine, ke atas"><svg class="logo idle" viewBox="14 8 604 274" role="img" aria-label="Tilik Zine"><path d="M62 50V206Q62 248 104 248H132M14 142H132M190 142V270M290 8V270M390 142V270M490 8V270M496 208L588 132M528 178L596 272"/><g class="ed"><circle class="eye" cx="190" cy="66" r="40"/><circle class="pu" cx="190" cy="66" r="19"/></g><g class="ed"><circle class="eye" cx="390" cy="66" r="40"/><circle class="pu" cx="390" cy="66" r="19"/></g><g transform="rotate(-7 566 62)"><rect x="520" y="40" width="94" height="52" rx="13" fill="var(--ink)"/><rect x="520" y="34" width="94" height="52" rx="13" fill="var(--jingga)" stroke="var(--ink)" stroke-width="4"/><text x="567" y="70" text-anchor="middle" font-size="31" font-weight="800" fill="var(--ink)">zine</text></g></svg></a></div>
@@ -118,7 +118,7 @@ iframe{flex:1;border:0;width:100%;min-height:0}body.buka{overflow:hidden}
 
 <footer class="w"><div class="dua"><img src="aset/2mimbar-ikon-putih.svg" alt=""><img src="aset/2mimbar-nama-putih.svg" alt="2Mimbar"></div><p>Laman ini disajikan untuk Anda oleh <span style="white-space:nowrap">Media 2 Mimbar</span></p></footer>
 
-<div id="baca" role="dialog" aria-modal="true" aria-label="Ruang baca" hidden><div><a href="#etalase" id="tutup" class="btn p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6L4 12L10 18"/></svg>Etalase</a><span></span></div></div>
+<div id="baca" role="dialog" aria-modal="true" aria-label="Ruang baca" hidden><div><a href="#etalase" id="tutup" class="btn p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6L4 12L10 18"/></svg>Etalase</a><span></span><a id="tanggapi" class="btn p" href="tanggapan/">Tanggapi</a></div></div>
 <script>{
 const $=s=>document.querySelector(s),b=$('#baca');
 document.documentElement.classList.add('js');
@@ -128,7 +128,7 @@ let f=null,last=null,dari=null;addEventListener('click',e=>{const a=e.target.clo
 // Dipasang juga di dalam iframe, karena fokus pembaca ada di sana
 const esc=e=>{if(e.key=='Escape'&&f)location.hash='etalase'};
 const route=()=>{const id=location.hash.slice(1),a=[...document.querySelectorAll('[data-src]')].find(e=>e.hash=='#'+id);
-if(a){if(f&&last==a)return;f?.remove();f=document.createElement('iframe');f.src=a.dataset.src;f.title=a.dataset.title;f.onload=()=>{if(!f)return;f.focus();try{f.contentWindow.addEventListener('keydown',esc)}catch{}};b.append(f);b.querySelector('span').textContent=a.dataset.title;b.hidden=false;document.body.classList.add('buka');last=a}
+if(a){if(f&&last==a)return;f?.remove();f=document.createElement('iframe');f.src=a.dataset.src;f.title=a.dataset.title;f.onload=()=>{if(!f)return;f.focus();try{f.contentWindow.addEventListener('keydown',esc)}catch{}};b.append(f);b.querySelector('span').textContent=a.dataset.title;$('#tanggapi').href='tanggapan/#'+id.replace(/^buku-/,'');b.hidden=false;document.body.classList.add('buka');last=a}
 else if(f){f.remove();f=null;b.hidden=true;document.body.classList.remove('buka');(dari?.hash==last.hash?dari:last).focus({preventScroll:true})}};
 addEventListener('hashchange',route);route();
 addEventListener('keydown',esc);
@@ -136,9 +136,9 @@ if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matche
 
 // Potret Bin Waris: kepala mengikuti baris bacaan dan kata terbang dari bukunya, digerakkan oleh guliran
 const pt=$('.potret'),kp=$('#kepala'),kt=[...document.querySelectorAll('.terbang text')],tenang=matchMedia('(prefers-reduced-motion:reduce)');
-const gambar=p=>{
 // Gambar utuh tampil dulu; lapisan bergerak menggantikannya hanya kalau badan dan kepala sama-sama termuat
 Promise.all([...pt.querySelectorAll('image.lapis,.lapis image')].map(e=>new Promise((ya,tidak)=>{const g=new Image();g.onload=ya;g.onerror=tidak;g.src=e.getAttribute('href')}))).then(()=>pt.classList.add('siap'),()=>{});
+const gambar=p=>{
 // Satu baris: kepala menyapu pelan ke kanan, lalu kembali cepat ke awal baris berikutnya
 const b=p*4,l=b%1,x=l<.78?l/.78:1-(l-.78)/.22,h=x*x*(3-2*x);
 kp.setAttribute('transform',`translate(${(h*12-6).toFixed(2)} ${(6+p*8).toFixed(2)}) rotate(${(4-h*7).toFixed(2)} 490 536)`);

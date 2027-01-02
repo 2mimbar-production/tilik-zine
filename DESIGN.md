@@ -76,3 +76,11 @@ Beranda hanya digulir ke bawah: tanpa menu, tanpa kartu geser. Menggeser halaman
 - **Favicon:** `aset/favicon.svg` dan `aset/apple-touch-icon.png` (180x180).
 - **Gambar pratinjau:** `aset/pratinjau.png` (1200x630), berisi logo, kalimat makna, dan foto halftone.
 - **Isi zine dan versi buku** punya gaya masing-masing dan tidak mengikuti sistem ini.
+
+## Tanggapan dan privasi
+
+- **Ruang baca** punya tombol "Tanggapi" di kanan atas, menuju `tanggapan/#nama-zine`. Isi `zine/` dan `buku/` tidak disentuh.
+- **Gaya** ada di `tanggapan/gaya.css`, memakai token yang sama dengan beranda. Halaman ini sengaja lebih tenang: warna hanya untuk tanda dan kabar.
+- **Bin Waris** selalu biru dengan tanda "Penulis". Tanda itu berasal dari peran di basis data, bukan dari nama akun.
+- **Kuning** untuk kabar dan sematan, **jingga** untuk yang menunggu atau disembunyikan.
+- Foto akun Google tidak ditampilkan; cukup huruf pertama namanya.
