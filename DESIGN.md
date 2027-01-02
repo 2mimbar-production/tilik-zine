@@ -71,7 +71,7 @@ Beranda hanya digulir ke bawah: tanpa menu, tanpa kartu geser. Menggeser halaman
 
 - **Mata:** ciri khas Tilik. Dipakai di logo, favicon, dan ilustrasi, melirik ke kiri (masa lalu) lalu ke kanan (zaman ini).
 - **Tanda tangan Bin Waris** (`aset/tanda-tangan-bin-waris.svg`, versi putih untuk latar gelap): cap penulis. Selalu ada di halaman penutup tiap zine, dan di kartu penulis beranda. Jangan dimiringkan, diberi garis tepi, atau diwarnai selain ink dan putih.
-- **Potret Bin Waris** (`aset/bin-waris.webp` dan lapisan kepalanya, `aset/bin-waris-kepala.webp`): ilustrasi garis di atas kuning. Hanya untuk memperkenalkan penulis. Kedua berkas harus selalu dipakai bersama.
+- **Potret Bin Waris** (`aset/bin-waris.webp`): ilustrasi garis di atas kuning. Hanya untuk memperkenalkan penulis. Untuk geraknya ada dua lapisan, `bin-waris-badan.webp` dan `bin-waris-kepala.webp`, yang baru tampil kalau keduanya termuat. Kalau gambarnya diganti, pakai nama berkas baru supaya tidak tercampur dengan simpanan browser.
 - **Logo 2Mimbar** (`aset/2mimbar-*.svg`): di kaki laman, putih di atas ink, bersama kalimat "Laman ini disajikan untuk Anda oleh Media 2 Mimbar". Ikonnya saja boleh dipakai dalam warna ink di kartu peran.
 - **Favicon:** `aset/favicon.svg` dan `aset/apple-touch-icon.png` (180x180).
 - **Gambar pratinjau:** `aset/pratinjau.png` (1200x630), berisi logo, kalimat makna, dan foto halftone.
