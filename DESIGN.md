@@ -11,12 +11,12 @@ Sistem ini berlaku untuk beranda dan bingkai ruang baca.
 | `--ink` | #14181F | teks, garis, bayangan, tombol utama, kaki laman |
 | `--kertas` | #FFF2F6 | latar halaman |
 | `--putih` | #FFFFFF | badan kartu, tombol kedua |
-| `--kuning` | #FFC116 | kartu sorotan, stabilo judul, tombol menu dan kembali, favicon |
-| `--jingga` | #FF6433 | label, rak, kartu peran, buku di ilustrasi |
-| `--toska` | #06C9B0 | rak, kartu peran, sapuan kuas, bentuk hiasan |
-| `--biru` | #1C48E8 | kartu penulis (teks putih), rak, fokus keyboard |
+| `--kuning` | #FFC116 | zine terbaru dan pembuka saja: kartu sorotan, stabilo judul, lingkaran foto; juga favicon |
+| `--jingga` | #FF6433 | label, rak, bayangan tombol utama, ikon peran, buku di ilustrasi |
+| `--toska` | #06C9B0 | rak, ikon peran, sapuan kuas, tanda kutip, bentuk hiasan |
+| `--biru` | #1C48E8 | kartu penulis (teks putih), rak, ikon peran, fokus keyboard |
 
-- **Rak di daftar** bergilir otomatis: jingga, toska, biru, kuning.
+- **Rak di daftar** bergilir otomatis: jingga, toska, biru. Kuning tidak ikut, supaya tetap berarti "zine terbaru".
 - **Teks di atas jingga, kuning, toska:** selalu `--ink`. Putih hanya di atas biru dan ink.
 
 ## Huruf
@@ -27,28 +27,40 @@ Sistem ini berlaku untuk beranda dan bingkai ruang baca.
 ## Bentuk
 
 - **Garis:** 2,5px `--ink`. **Sudut:** kartu 16px, tombol 11px.
-- **Bayangan:** padat, ke kanan bawah, tanpa blur. Sorotan 8px, kartu 6px, tombol putih dan kuning 3px. Saat ditekan, benda bergeser ke arah bayangannya.
-- **Tombol:** `.btn` ink untuk "Baca zine", `.btn.p` putih untuk pilihan kedua, `.btn.k` kuning untuk menu, geser, dan kembali. Area ketuk minimal 44px.
+- **Bayangan:** padat, ke kanan bawah, tanpa blur. Sorotan 8px, kartu 6px, tombol utama 4px berwarna jingga. Hanya untuk zine, tombol utama, kartu penulis, dan menu ponsel. Saat ditekan, benda bergeser ke arah bayangannya.
+- **Tombol:** `.btn` ink untuk "Baca zine", `.btn.p` putih tanpa bayangan untuk pilihan kedua, menu, geser, dan kembali. Di ponsel, pilihan kedua di pembuka dan daftar menjadi tautan bergaris bawah. Area ketuk minimal 44px.
 - **Sampul** (`.cv`) tampil sebagai buku: miring 3 sampai 4 derajat, dengan tebal halaman dari bayangan bertumpuk.
 
 ## Hiasan
 
-- **Titik** (`--titik`), **garis kilat** (`.kilat`), **sapuan kuas** di bawah judul (`.sapuan`), serta lingkaran, segitiga, dan gelombang.
+- **Titik** (`--titik`), **garis kilat** (`.kilat`, cukup sekali, di foto pembuka), **sapuan kuas** di bawah judul (`.sapuan`), serta lingkaran, segitiga, dan gelombang.
 - Hiasan berada di belakang atau di tepi. Tidak boleh menutupi teks dan sampul, dan disembunyikan dari pembaca layar.
 - **Foto halftone:** hitam putih bertitik 45 derajat, bertepi putih seperti guntingan, paling banyak satu warna aksen. Berkas: `aset/membaca.webp` dan `aset/tumpukan-buku.webp`. Keduanya dibuat dengan AI; orangnya fiktif dan bukan penulis.
+
+## Hierarki
+
+Urutan perhatian: makna Tilik, zine terbaru, zine lain, penulis, lalu keterangan peran. Setiap tambahan harus menjaga urutan ini.
+
+| Teks | Desktop | Ponsel |
+|---|---|---|
+| Judul pembuka | 58px | 36px |
+| Judul bagian | 50px | 32px |
+| Judul sorotan | 46px | 30px |
+| Judul zine di daftar | 27px | 19px |
+| Kalimat pasangan di daftar | 20px | 17px |
 
 ## Susunan beranda
 
 1. **Bilah atas:** logo dan menu. Di ponsel, menu dibuka lewat tombol.
-2. **Pembuka:** makna Tilik sebagai judul, nama Bin Waris, dan tombol "Baca zine terbaru". Di ponsel 390x760, judul dan tombol ini harus terlihat tanpa menggulir.
+2. **Pembuka:** makna Tilik sebagai judul, nama Bin Waris, dan tombol "Baca [judul zine terbaru]". Di ponsel 390x760, judul dan tombol ini harus terlihat tanpa menggulir.
 3. **Sorotan** (`.sorot`): satu zine terbaru.
-4. **Zine lainnya** (`#lain`): kartu yang digeser ke samping, urut dari yang terbaru. Tombol geser hanya muncul kalau kartunya tidak muat.
-5. **Di balik Tilik:** Tilik rumahnya, Bin Waris penulisnya, Media 2 Mimbar penyajinya.
+4. **Zine lainnya** (`#lain`): urut dari yang terbaru. Di ponsel tersusun ke bawah sampai tiga kartu, lalu otomatis menjadi kartu geser mulai kartu keempat. Tombol geser hanya muncul kalau kartunya tidak muat.
+5. **Di balik Tilik:** Tilik rumahnya, Bin Waris penulisnya, Media 2 Mimbar penyajinya. Kartu putih datar, bukan tautan; warnanya hanya di ikon.
 6. **Kutipan penulis dan kaki laman.**
 
 **Kalimat pasangan** mempertemukan bacaan lama dengan persoalan kini: "[yang ditilik], untuk [zaman ini]." Satu kalimat, tanpa kotak.
 
-**Saat zine baru terbit:** pindahkan zine di sorotan menjadi `<li class="z kartu">` pertama di daftar, lalu isi sorotan dengan zine baru dan arahkan tombol "Baca zine terbaru" ke sana. Sampul 4:5 memakai kelas `cv s`, sampul 5:7 cukup `cv`.
+**Saat zine baru terbit:** pindahkan zine di sorotan menjadi `<li class="z kartu">` pertama di daftar, lalu isi sorotan dengan zine baru dan sesuaikan judul dan tautan tombol di pembuka. Sampul 4:5 memakai kelas `cv s`, sampul 5:7 cukup `cv`.
 
 ## Identitas
 
