@@ -1,98 +1,112 @@
 <!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tilik Zine</title>
-<meta name="description" content="Melihat kembali literatur masa lalu untuk memahami zaman ini. Kumpulan zine interaktif tulisan Bin Waris."><meta property="og:title" content="Tilik Zine"><meta property="og:description" content="Melihat kembali literatur masa lalu untuk memahami zaman ini. Kumpulan zine interaktif tulisan Bin Waris."><meta property="og:type" content="website">
-<meta name="claude:search" content="Tilik Zine, etalase zine digital interaktif kumpulan tulisan Bin Waris. Pengunjung memilih sampul zine lalu membacanya satu layar penuh. Tampilan ceria bergaris tepi hitam, warna rata jingga, kuning, toska, biru, dengan logo tilik yang huruf i-nya bermata. Interactive zine library, online reading room, web zine collection.">
+<meta name="description" content="Menilik adalah melihat kembali literatur masa lalu untuk memahami zaman ini. Kumpulan zine interaktif tulisan Bin Waris.">
+<meta property="og:title" content="Tilik Zine"><meta property="og:description" content="Menilik adalah melihat kembali literatur masa lalu untuk memahami zaman ini. Kumpulan zine interaktif tulisan Bin Waris."><meta property="og:type" content="website"><meta property="og:locale" content="id_ID"><meta property="og:url" content="https://tilikzine.id/">
+<meta property="og:image" content="https://tilikzine.id/aset/pratinjau.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Logo Tilik Zine. Menilik adalah melihat kembali literatur masa lalu untuk memahami zaman ini."><meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="Tilik Zine, etalase zine digital interaktif kumpulan tulisan Bin Waris. Pengunjung memilih sampul zine lalu membacanya satu layar penuh. Tampilan tenang di atas putih, bergaris tinta, beraksen kuning, dengan logo tilik yang huruf i-nya bermata. Interactive zine library, online reading room, web zine collection.">
+<link rel="icon" href="aset/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="aset/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&family=Montserrat:wght@500;700;800&display=swap">
 <style>
 /* Design system Tilik Zine: lihat DESIGN.md */
-:root{--ink:#14181F;--kertas:#FFF2F6;--putih:#fff;--jingga:#FF6433;--kuning:#FFC116;--toska:#06C9B0;--biru:#1C48E8;--muda:#FFE4DC;--krem:#FFF3C9;--garis:2px solid var(--ink);--r:14px;--jatuh:0 5px 0 var(--ink)}
+:root{--ink:#14181F;--redam:#565B64;--kertas:#fff;--kuning:#FFC116;--jingga:#FF6433;--garis:2px solid var(--ink);--serif:Fraunces,Georgia,serif;--sela:clamp(56px,8vw,104px)}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--kertas);color:var(--ink);color-scheme:light;font:500 17px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
-h1,h2,p,dl,dd{margin:0}.w{padding-inline:max(16px,calc(50% - 540px))}
-h2{font-size:clamp(32px,5vw,46px);line-height:1.08;font-weight:800;letter-spacing:-.025em;text-wrap:balance}p{text-wrap:pretty}
-.kartu{border:var(--garis);border-radius:var(--r);box-shadow:var(--jatuh);background:var(--putih);overflow:hidden}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;background:var(--ink);color:#fff;border:var(--garis);border-radius:12px;font-weight:700;text-decoration:none;transition:transform .12s,box-shadow .12s}
-.btn.p{background:var(--putih);color:var(--ink)}.btn.p:hover{background:var(--krem)}.dua-cara{display:flex;flex-wrap:wrap;gap:12px}
-.btn.k{background:var(--kuning);color:var(--ink);box-shadow:0 4px 0 var(--ink)}.btn.k:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--ink)}.btn.k:active{transform:translateY(4px);box-shadow:none}
-:focus-visible{outline:3px solid var(--biru);outline-offset:3px}
+body{margin:0;background:var(--kertas);color:var(--ink);color-scheme:light;font:500 16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,blockquote{margin:0}ul{padding:0;list-style:none}p{text-wrap:pretty}.w{padding-inline:max(16px,calc(50% - 540px))}
+h2,h3,.pas,blockquote{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;text-wrap:balance}h2{font-size:clamp(30px,3.6vw,42px);line-height:1.1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--kuning);color:var(--ink);border:var(--garis);border-radius:12px;font-weight:700;text-decoration:none;white-space:nowrap;transition:transform .12s,box-shadow .12s}
+.btn.k{box-shadow:0 4px 0 var(--ink)}.btn.k:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--ink)}.btn.k:active{transform:translateY(4px);box-shadow:none}
+.btn.g{min-height:44px;padding:0 16px;font-size:15px;background:none}.btn.g:hover{background:var(--kuning)}
+.teks{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-size:15px;text-underline-offset:.3em;white-space:nowrap}.teks:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}footer :focus-visible{outline-color:#fff}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style></head><body>
-<style>
-header{padding-block:clamp(26px,5vw,56px) clamp(28px,4vw,48px);display:grid;gap:clamp(22px,4vw,56px);align-items:end}
-.logo{width:100%;max-width:600px;display:block;overflow:visible}.logo path{stroke:var(--ink);stroke-width:44;stroke-linejoin:round;fill:none}
+
+/* Kepala */
+header{padding-block:20px 18px;display:grid;gap:10px}h1{line-height:0}
+.logo{width:132px;display:block;overflow:visible}.logo path{stroke:var(--ink);stroke-width:44;stroke-linejoin:round;fill:none}
 .eye{fill:#fff;stroke:var(--ink);stroke-width:9}.pu{fill:var(--ink);transition:transform .2s ease-out;transform:translate(var(--x,-13px),var(--y,3px))}
 .idle .pu{animation:lihat 9s ease-in-out infinite}.ed{transform-box:fill-box;transform-origin:center;animation:kedip 6s infinite}
 @keyframes lihat{0%,40%{transform:translate(-14px,3px)}48%,72%{transform:translate(14px,4px)}80%,100%{transform:translate(-14px,3px)}}
 @keyframes kedip{0%,94%,100%{transform:none}97%{transform:scaleY(.08)}}
-.cap{display:inline-block;height:2.2em;width:auto;vertical-align:baseline;margin:-.1em 0 -.79em .1em}header p{font-size:clamp(19px,2.2vw,23px);line-height:1.4;max-width:24em}
-@media(min-width:860px){header{grid-template-columns:1.25fr 1fr}}
-</style>
-<header class="w"><h1><svg class="logo idle" viewBox="14 8 604 274" role="img" aria-label="Tilik Zine"><path d="M62 50V206Q62 248 104 248H132M14 142H132M190 142V270M290 8V270M390 142V270M490 8V270M496 208L588 132M528 178L596 272"/><g class="ed"><circle class="eye" cx="190" cy="66" r="40"/><circle class="pu" cx="190" cy="66" r="19"/></g><g class="ed"><circle class="eye" cx="390" cy="66" r="40"/><circle class="pu" cx="390" cy="66" r="19"/></g><g transform="rotate(-7 566 62)"><rect x="520" y="40" width="94" height="52" rx="13" fill="var(--ink)"/><rect x="520" y="34" width="94" height="52" rx="13" fill="var(--jingga)" stroke="var(--ink)" stroke-width="4"/><text x="567" y="70" text-anchor="middle" font-size="31" font-weight="800" fill="var(--ink)">zine</text></g></svg></h1>
-<p>Melihat kembali literatur masa lalu untuk memahami zaman ini. Kumpulan zine interaktif <span style="white-space:nowrap">tulisan <img class="cap" src="aset/tanda-tangan-bin-waris.svg" alt="Bin Waris." width="1615" height="680"></span></p></header>
-<style>
-#etalase{display:grid;gap:clamp(24px,4vw,44px);padding-block:4px clamp(44px,7vw,84px)}
-.z{display:grid}.rak{background:var(--kuning);padding:34px 20px 40px;display:grid;place-items:center;border-bottom:var(--garis)}.z:nth-child(3n+2) .rak{background:var(--jingga)}.z:nth-child(3n) .rak{background:var(--toska)}
-.cv{display:block;width:min(62vw,280px);aspect-ratio:5/7;border:var(--garis);border-radius:10px;overflow:hidden;box-shadow:0 7px 0 var(--ink);transition:transform .15s,box-shadow .15s}.cv.s{aspect-ratio:4/5}
-.cv:hover{transform:translateY(3px);box-shadow:0 4px 0 var(--ink)}.cv svg,.cv img{display:block;width:100%;height:100%;object-fit:cover}.cv text{font-family:Fraunces,Georgia,serif;text-anchor:middle}
-.isi{padding:clamp(22px,4vw,44px) clamp(18px,4vw,44px);align-self:center}.isi h2+p{margin-top:12px;max-width:32em}
-.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;font-weight:700;margin-bottom:12px}.meta span{display:flex;align-items:center;gap:7px}.meta svg,.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
-dl{margin:22px 0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px}dl div{border:var(--garis);border-radius:12px;padding:12px 14px;background:var(--muda)}dl div+div{background:var(--krem)}dt{font-size:14px}dd{font-weight:700;line-height:1.35;margin-top:3px}
-@media(min-width:760px){.z{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}.rak{border-bottom:0;border-right:var(--garis);padding-block:52px 60px}.z:nth-child(2n){grid-template-columns:minmax(0,6fr) minmax(0,5fr)}.z:nth-child(2n) .rak{order:2;border-right:0;border-left:var(--garis)}}
-@media(max-width:759px){.isi .btn{flex:1 1 100%}.dua-cara .btn{padding-inline:12px;flex:1 1 130px}}
-</style>
-<main id="etalase" class="w"><article class="z kartu"><div class="rak">
-<a class="cv" href="#pagi-yang-baru" data-src="zine/pagi-yang-baru.html" data-title="Pagi yang Baru" aria-label="Buka zine Pagi yang Baru"><svg viewBox="0 0 300 420" aria-hidden="true"><rect width="300" height="420" fill="#131A35"/><g id="st" fill="#F4EBDD"></g><circle cx="150" cy="362" r="62" fill="#F28C45"/><rect y="350" width="300" height="70" fill="#4B3B6B"/><path d="M8 0V420" stroke="#ffffff22" stroke-width="2"/><g font-size="50" fill="#F4EBDD"><text x="150" y="128">PAGI</text><text x="150" y="212">BARU</text></g><g font-size="34" fill="#F28C45"><text x="150" y="166">yang</text><text x="150" y="252">(?)</text></g></svg></a></div>
-<div class="isi"><p class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6H20V20H4ZM4 11H20M8 3V7M16 3V7"/></svg>1 Januari 2027</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7Q8 4 3 5V19Q8 18 12 21Q16 18 21 19V5Q16 4 12 7V21"/></svg>23 halaman, 5 menit</span></p><h2>Pagi yang Baru</h2><p>Malam menyalakan petasan, lalu fajar datang diam-diam. Benarkah pagi ini baru? Sebuah pertanyaan untuk tahun 2027, ditemani syair dari Tunisia.</p>
-<dl><div><dt>Yang ditilik</dt><dd>Syair Abul Qosim Asy Syabi, penyair Tunisia (wafat 1934)</dd></div><div><dt>Untuk zaman ini</dt><dd>Pergantian tahun dan harapan umat</dd></div></dl>
-<div class="dua-cara"><a class="btn" href="#pagi-yang-baru">Baca zine<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12H20M14 6L20 12L14 18"/></svg></a><a class="btn p" href="#buku-pagi-yang-baru" data-src="buku/index.html#pagi-yang-baru" data-title="Pagi yang Baru"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3H18V21H6ZM9 8H15M9 12H15M9 16H13"/></svg>Versi buku</a></div></div></article>
-<article class="z kartu"><div class="rak">
-<a class="cv s" href="#pagi-yang-berbeda" data-src="zine/pagi-yang-berbeda.html" data-title="Pagi Yang Berbeda" aria-label="Buka zine Pagi Yang Berbeda"><img src="zine/pagi-yang-berbeda-sampul.webp" alt="" width="1080" height="1350"></a></div>
-<div class="isi"><p class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6H20V20H4ZM4 11H20M8 3V7M16 3V7"/></svg>19 Oktober 2026</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7Q8 4 3 5V19Q8 18 12 21Q16 18 21 19V5Q16 4 12 7V21"/></svg>20 halaman, 4 menit</span></p><h2>Pagi Yang Berbeda</h2><p>Sepekan penuh ilmu: lelah, haru, lalu syukur. Tentang buku yang lama ditemani debu, dan narasi yang harus sampai menjadi aksi.</p>
-<dl><div><dt>Yang ditilik</dt><dd>Literasi di rak-rak terdalam perpustakaan</dd></div><div><dt>Untuk zaman ini</dt><dd>Menjadikan ilmu narasi, lalu aksi nyata</dd></div></dl>
-<div class="dua-cara"><a class="btn" href="#pagi-yang-berbeda">Baca zine<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12H20M14 6L20 12L14 18"/></svg></a><a class="btn p" href="#buku-pagi-yang-berbeda" data-src="buku/index.html#pagi-yang-berbeda" data-title="Pagi Yang Berbeda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3H18V21H6ZM9 8H15M9 12H15M9 16H13"/></svg>Versi buku</a></div></div></article>
-<article class="z kartu"><div class="rak">
-<a class="cv s" href="#siap-salah-jenderal" data-src="zine/siap-salah-jenderal.html" data-title="Siap Salah Jenderal" aria-label="Buka zine Siap Salah Jenderal"><img src="zine/siap-salah-jenderal-sampul.webp" alt="" width="1080" height="1350"></a></div>
-<div class="isi"><p class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6H20V20H4ZM4 11H20M8 3V7M16 3V7"/></svg>17 Agustus 2026</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7Q8 4 3 5V19Q8 18 12 21Q16 18 21 19V5Q16 4 12 7V21"/></svg>18 halaman, 3 menit</span></p><h2>Siap Salah Jenderal</h2><p>Lagu-lagu perjuangan pernah menitipkan harapan. Delapan puluh satu tahun kemudian, masihkah negeri ini seperti yang dinyanyikan? Sebuah refleksi kemerdekaan dari dalam kereta.</p>
-<dl><div><dt>Yang ditilik</dt><dd>Lagu-lagu perjuangan, wejangan para pendiri bangsa</dd></div><div><dt>Untuk zaman ini</dt><dd>81 tahun kemerdekaan dan rakyat yang terus berharap</dd></div></dl>
-<div class="dua-cara"><a class="btn" href="#siap-salah-jenderal">Baca zine<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12H20M14 6L20 12L14 18"/></svg></a><a class="btn p" href="#buku-siap-salah-jenderal" data-src="buku/index.html#siap-salah-jenderal" data-title="Siap Salah Jenderal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3H18V21H6ZM9 8H15M9 12H15M9 16H13"/></svg>Versi buku</a></div></div></article></main>
-<style>
-#tentang{padding-block:clamp(44px,7vw,88px);display:grid;gap:20px;background:var(--jingga);border-block:var(--garis)}
-#tentang p{max-width:34em;font-size:18px;font-weight:700;line-height:1.5}#tentang p+p{margin-top:14px}
-@media(min-width:760px){#tentang{grid-template-columns:5fr 6fr;gap:clamp(40px,7vw,100px)}}
-</style>
-<section id="tentang" class="w"><h2>Menilik adalah melihat kembali.</h2><div><p>Setiap zine di sini berangkat dari bacaan lama, baik literatur Islam maupun literatur sejarah lainnya, lalu membawanya ke hadapan zaman kita.</p><p>Zine berikutnya akan menyusul di etalase ini.</p></div></section>
-<style>
-#penulis{padding-block:clamp(44px,7vw,88px)}#penulis .kartu{background:var(--biru);color:#fff;display:grid}
-#penulis blockquote{margin:0;font-size:clamp(25px,3.6vw,38px);line-height:1.2;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
-#penulis .t{padding:clamp(26px,4vw,48px) clamp(20px,4vw,48px);align-self:center}#penulis img{display:block;width:min(62vw,250px);height:auto;margin:0 0 24px -4px}
-#penulis svg{display:block;width:100%;max-width:400px;margin:0 auto;align-self:end}.kt{animation:tari 2.4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}.kt:nth-child(2n){animation-direction:alternate-reverse}
-@keyframes tari{from{transform:rotate(-9deg)}to{transform:rotate(9deg) translateY(-8px)}}
-@media(min-width:760px){#penulis .kartu{grid-template-columns:6fr 5fr}}
-footer{background:var(--ink);color:#fff;padding-block:34px;display:flex;flex-wrap:wrap;gap:18px 24px;align-items:center;font-weight:700}.dua{display:flex;align-items:center;gap:12px;flex:none}.dua img{display:block;height:46px;width:auto}.dua img+img{height:22px}footer p{max-width:24em;line-height:1.4}footer>span{margin-left:auto}@media(max-width:759px){footer>span{margin-left:0;width:100%}}
-</style>
-<section id="penulis" class="w" aria-label="Tentang penulis"><div class="kartu"><div class="t"><img src="aset/tanda-tangan-bin-waris-putih.svg" alt="Bin Waris" width="1615" height="680"><blockquote>Aku adalah penulis yang melekat di tanganku pena, menumpuk di depanku kertas, dan menari di kepalaku kata.</blockquote></div>
-<svg viewBox="0 0 400 340" aria-hidden="true" stroke="#14181F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-<g font-family="Montserrat,sans-serif" font-weight="800" font-size="58" text-anchor="middle" paint-order="stroke"><text class="kt" x="76" y="92" fill="#FFC116">k</text><text class="kt" x="148" y="62" fill="#06C9B0">a</text><text class="kt" x="222" y="84" fill="#fff">t</text><text class="kt" x="294" y="60" fill="#FF6433">a</text></g>
-<path d="M52 344L46 316L64 292H352L362 316L356 344Z" fill="#fff"/><path d="M58 292L50 268L344 256L356 292Z" fill="#fff"/><path d="M62 268L74 240L362 246L350 268Z" fill="#FFF3C9"/><path d="M66 240L60 214L338 206L352 240Z" fill="#fff"/><path d="M78 212L86 128L322 122L334 208Z" fill="#fff"/>
-<circle cx="164" cy="160" r="21" fill="#fff"/><circle cx="222" cy="159" r="21" fill="#fff"/><g fill="#14181F" stroke="none"><circle cx="172" cy="165" r="10"/><circle cx="230" cy="164" r="10"/></g><path d="M118 196H250" fill="none"/>
-<g transform="rotate(28 300 150)"><path d="M284 40H316V176L300 208L284 176Z" fill="#FF6433"/><path d="M284 40V30Q284 18 300 18T316 30V40Z" fill="#14181F"/><path d="M284 160H316V176L300 208L284 176Z" fill="#FFC116"/><path d="M300 208V188" fill="none"/><path d="M308 50V130" fill="none"/></g></svg></div></section>
-<footer class="w"><div class="dua"><img src="aset/2mimbar-ikon-putih.svg" alt=""><img src="aset/2mimbar-nama-putih.svg" alt="2Mimbar"></div><p>Laman ini disajikan untuk Anda oleh <span style="white-space:nowrap">Media 2 Mimbar</span></p><span>Tilik Zine</span></footer>
-<style>
+header p{font-size:16px;line-height:1.5;max-width:31em}header p span{white-space:nowrap}.cap{display:inline-block;height:2.2em;width:auto;vertical-align:baseline;margin:-.05em 0 -.79em .1em}
+@media(min-width:760px){header{grid-template-columns:5fr 6fr;gap:clamp(32px,5vw,72px);align-items:end;padding-block:36px 30px}.logo{width:200px}header p{font-size:18px}}
+
+/* Sampul dan rak: --rak adalah versi redup warna sampul */
+.rak{background:var(--rak);display:grid;place-items:center;border:var(--garis)}
+.cv{display:block;width:100%;aspect-ratio:5/7;border:var(--garis);border-radius:8px;overflow:hidden;box-shadow:0 6px 0 var(--ink);transition:transform .15s,box-shadow .15s}.cv.s{aspect-ratio:4/5}
+.cv:hover{transform:translateY(3px);box-shadow:0 3px 0 var(--ink)}.cv svg,.cv img{display:block;width:100%;height:100%;object-fit:cover}.cv text{font-family:var(--serif);text-anchor:middle}
+.ket{font-size:14px;line-height:1.45;color:var(--redam)}.aksi{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+
+/* Sorotan: zine terbaru */
+.sorot .rak{margin-inline:-16px;border-inline:0;padding:20px 20px 26px}.sorot .cv{width:150px}
+.sorot .isi{padding-top:18px}.sorot h2{font-size:clamp(34px,5.6vw,68px);line-height:1.02}.sorot .pas{font-size:clamp(20px,2.7vw,32px);line-height:1.25;margin-top:8px}.sorot .aksi{margin:16px 0 14px}
+@media(max-width:380px){.sorot .rak{padding-block:16px 22px}.sorot .cv{width:118px}}
+@media(min-width:760px){.sorot{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,5vw,72px);align-items:center}.sorot .rak{margin:0;border:var(--garis);border-radius:14px;padding:44px 24px 52px}.sorot .cv{width:min(100%,280px)}.sorot .isi{padding:0}.sorot .pas{margin-top:18px}.sorot .aksi{margin:32px 0 24px}}
+
+/* Daftar zine lain */
+#lain{padding-top:var(--sela)}#lain ul{margin-top:22px;display:grid;column-gap:40px}
+.z{display:grid;grid-template-columns:116px 1fr;gap:18px;padding-block:24px;border-top:var(--garis);align-items:center}
+.z .rak{align-self:stretch;border-radius:12px;padding:16px 14px 20px}.z .cv{border-radius:6px;box-shadow:0 4px 0 var(--ink)}.z .cv:hover{box-shadow:0 1px 0 var(--ink)}
+.z h3{font-size:clamp(23px,2.4vw,28px);line-height:1.12}.z .pas{font-size:17px;line-height:1.35;letter-spacing:0;margin:8px 0}.z .aksi{margin-top:12px;column-gap:16px}
+@media(max-width:380px){.z{grid-template-columns:96px 1fr;gap:14px}.z .rak{padding:12px 10px 16px}.z .aksi{column-gap:12px}}
+@media(min-width:860px){#lain ul{grid-template-columns:1fr 1fr}.z{grid-template-columns:190px 1fr;gap:26px;padding-block:28px}.z .rak{padding:24px 24px 30px}.z .pas{font-size:19px}}
+
+/* Nama-nama di balik Tilik */
+#tentang{padding-block:var(--sela)}#tentang>p{max-width:38em;margin-top:18px}
+.peran{display:grid;margin-top:32px}.peran div{border-top:var(--garis);padding:16px 0 20px}.peran dt{font-family:var(--serif);font-size:26px;line-height:1.2}.peran dd{margin-top:4px}
+@media(min-width:760px){.peran{grid-template-columns:repeat(3,1fr);column-gap:40px}}
+#penulis{border-top:var(--garis);display:grid;gap:36px;padding-top:clamp(44px,6vw,76px)}#penulis blockquote{font-size:clamp(26px,3.5vw,42px);line-height:1.25}#penulis img{display:block;width:180px;height:auto;margin-top:20px}
+#penulis svg{display:block;width:min(78%,360px);margin-inline:auto;align-self:end}
+@media(min-width:760px){#penulis{grid-template-columns:7fr 4fr;gap:64px}#penulis .t{padding-bottom:clamp(44px,6vw,76px);align-self:center}#penulis svg{width:100%}}
+
+/* Ajakan dan kaki laman */
+#kabar{background:var(--kuning);border-top:var(--garis);padding-block:clamp(36px,5vw,60px);display:flex;flex-wrap:wrap;gap:22px 48px;align-items:center;justify-content:space-between}#kabar[hidden]{display:none}#kabar h2{max-width:17em}#kabar .btn{background:#fff}
+footer{background:var(--ink);color:#fff;padding-block:34px;display:flex;flex-wrap:wrap;gap:18px 24px;align-items:center}.dua{display:flex;align-items:center;gap:12px;flex:none}.dua img{display:block;height:46px;width:auto}.dua img+img{height:22px}footer p{max-width:24em;line-height:1.4}footer>span{margin-left:auto}@media(max-width:759px){footer>span{margin-left:0;width:100%}}
+
+/* Ruang baca */
 #baca{position:fixed;inset:0;z-index:9;background:var(--ink);display:flex;flex-direction:column}#baca[hidden]{display:none}
-#baca div{display:flex;align-items:center;gap:12px;height:60px;padding:0 12px;color:var(--ink);background:var(--kertas);border-bottom:var(--garis);font-weight:700;font-size:15px}
-#baca .btn{min-height:44px;height:40px;padding:0 14px;margin-top:-4px;border-radius:10px;flex:none}#baca span{margin-left:auto;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#baca div{display:flex;align-items:center;gap:12px;height:60px;padding:0 12px;background:var(--kertas);border-bottom:var(--garis);font-size:15px}
+#baca .btn{min-height:44px;padding:0 14px;gap:10px;margin-top:-4px;border-radius:10px;flex:none}#baca svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}#baca span{margin-left:auto;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 iframe{flex:1;border:0;width:100%;min-height:0}body.buka{overflow:hidden}
-</style>
+</style></head><body>
+<header class="w"><h1><svg class="logo idle" viewBox="14 8 604 274" role="img" aria-label="Tilik Zine"><path d="M62 50V206Q62 248 104 248H132M14 142H132M190 142V270M290 8V270M390 142V270M490 8V270M496 208L588 132M528 178L596 272"/><g class="ed"><circle class="eye" cx="190" cy="66" r="40"/><circle class="pu" cx="190" cy="66" r="19"/></g><g class="ed"><circle class="eye" cx="390" cy="66" r="40"/><circle class="pu" cx="390" cy="66" r="19"/></g><g transform="rotate(-7 566 62)"><rect x="520" y="40" width="94" height="52" rx="13" fill="var(--ink)"/><rect x="520" y="34" width="94" height="52" rx="13" fill="var(--jingga)" stroke="var(--ink)" stroke-width="4"/><text x="567" y="70" text-anchor="middle" font-size="31" font-weight="800" fill="var(--ink)">zine</text></g></svg></h1>
+<p>Menilik adalah melihat kembali literatur masa lalu untuk memahami zaman ini, <span>lewat tulisan <img class="cap" src="aset/tanda-tangan-bin-waris.svg" alt="Bin Waris." width="1615" height="680"></span></p></header>
+
+<main id="etalase"><div class="w">
+<!-- Sorotan: selalu zine terbaru -->
+<article class="sorot" style="--rak:#C9C3D9"><div class="rak"><a class="cv" href="#pagi-yang-baru" data-src="zine/pagi-yang-baru.html" data-title="Pagi yang Baru" aria-label="Buka zine Pagi yang Baru"><svg viewBox="0 0 300 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="420" fill="#131A35"/><g id="st" fill="#F4EBDD"></g><circle cx="150" cy="362" r="62" fill="#F28C45"/><rect y="350" width="300" height="70" fill="#4B3B6B"/><path d="M8 0V420" stroke="#ffffff22" stroke-width="2"/><g font-size="50" fill="#F4EBDD"><text x="150" y="128">PAGI</text><text x="150" y="212">BARU</text></g><g font-size="34" fill="#F28C45"><text x="150" y="166">yang</text><text x="150" y="252">(?)</text></g></svg></a></div>
+<div class="isi"><h2>Pagi yang Baru</h2><p class="pas">Syair Tunisia, untuk malam tahun baru kita.</p><div class="aksi"><a class="btn k" href="#pagi-yang-baru">Baca zine</a><a class="teks" href="#buku-pagi-yang-baru" data-src="buku/index.html#pagi-yang-baru" data-title="Pagi yang Baru" aria-label="Versi buku Pagi yang Baru">Versi buku</a></div><p class="ket">Zine terbaru, 1 Januari 2027. 23 halaman, 5 menit.</p></div></article></div>
+
+<section id="lain" class="w"><h2>Zine lainnya</h2><ul>
+<!-- Urut dari yang terbaru -->
+<li class="z" style="--rak:#DDCDB4"><div class="rak"><a class="cv s" href="#pagi-yang-berbeda" data-src="zine/pagi-yang-berbeda.html" data-title="Pagi Yang Berbeda" aria-label="Buka zine Pagi Yang Berbeda"><img src="zine/pagi-yang-berbeda-sampul.webp" alt="" width="1080" height="1350" loading="lazy"></a></div>
+<div class="isi"><h3>Pagi Yang Berbeda</h3><p class="pas">Buku-buku berdebu, untuk kerja peradaban hari ini.</p><p class="ket">19 Oktober 2026, 4 menit</p><div class="aksi"><a class="btn g" href="#pagi-yang-berbeda">Baca zine</a><a class="teks" href="#buku-pagi-yang-berbeda" data-src="buku/index.html#pagi-yang-berbeda" data-title="Pagi Yang Berbeda" aria-label="Versi buku Pagi Yang Berbeda">Versi buku</a></div></div></li>
+<li class="z" style="--rak:#E4BFB8"><div class="rak"><a class="cv s" href="#siap-salah-jenderal" data-src="zine/siap-salah-jenderal.html" data-title="Siap Salah Jenderal" aria-label="Buka zine Siap Salah Jenderal"><img src="zine/siap-salah-jenderal-sampul.webp" alt="" width="1080" height="1350" loading="lazy"></a></div>
+<div class="isi"><h3>Siap Salah Jenderal</h3><p class="pas">Lagu perjuangan, untuk 81 tahun kemerdekaan.</p><p class="ket">17 Agustus 2026, 3 menit</p><div class="aksi"><a class="btn g" href="#siap-salah-jenderal">Baca zine</a><a class="teks" href="#buku-siap-salah-jenderal" data-src="buku/index.html#siap-salah-jenderal" data-title="Siap Salah Jenderal" aria-label="Versi buku Siap Salah Jenderal">Versi buku</a></div></div></li>
+</ul></section></main>
+
+<section id="tentang" class="w"><h2>Di balik Tilik</h2><p>Setiap zine di sini berangkat dari bacaan lama, baik literatur Islam maupun literatur sejarah lainnya, lalu membawanya ke hadapan zaman kita.</p>
+<dl class="peran"><div><dt>Tilik</dt><dd>Rumah bagi zine-zine ini.</dd></div><div><dt>Bin Waris</dt><dd>Penulis semua zine di Tilik.</dd></div><div><dt>Media 2 Mimbar</dt><dd>Penyaji laman ini untuk Anda.</dd></div></dl></section>
+
+<section id="penulis" class="w" aria-label="Tentang penulis"><div class="t"><blockquote>Aku adalah penulis yang melekat di tanganku pena, menumpuk di depanku kertas, dan menari di kepalaku kata.</blockquote><img src="aset/tanda-tangan-bin-waris.svg" alt="Bin Waris" width="1615" height="680"></div>
+<svg viewBox="40 118 332 226" aria-hidden="true" stroke="#14181F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" fill="#fff"><path d="M52 348L46 316L64 292H352L362 316L356 348Z"/><path d="M58 292L50 268L344 256L356 292Z"/><path d="M62 268L74 240L362 246L350 268Z" fill="#FFC116"/><path d="M66 240L60 214L338 206L352 240Z"/><path d="M78 212L86 128L322 122L334 208Z"/><circle cx="176" cy="160" r="21"/><circle cx="234" cy="159" r="21"/><g fill="#14181F" stroke="none"><circle cx="177" cy="169" r="10"/><circle cx="235" cy="168" r="10"/></g><path d="M118 196H250" fill="none"/></svg></section>
+
+<!-- Ajakan Instagram: isi href dengan alamat resmi, lalu hapus atribut hidden -->
+<section id="kabar" class="w" aria-label="Kabar zine berikutnya" hidden><h2>Zine berikutnya akan menyusul. Ikuti kabarnya di Instagram.</h2><a class="btn k">Ikuti di Instagram</a></section>
+<footer class="w"><div class="dua"><img src="aset/2mimbar-ikon-putih.svg" alt=""><img src="aset/2mimbar-nama-putih.svg" alt="2Mimbar"></div><p>Laman ini disajikan untuk Anda oleh <span style="white-space:nowrap">Media 2 Mimbar</span></p><span>Tilik Zine</span></footer>
+
 <div id="baca" role="dialog" aria-modal="true" aria-label="Ruang baca" hidden><div><a href="#etalase" id="tutup" class="btn k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6L4 12L10 18"/></svg>Etalase</a><span></span></div></div>
 <script>{
 const $=s=>document.querySelector(s),b=$('#baca');
 let r=9;const n=()=>(r=r*16807%2147483647)/2147483647;
 $('#st').innerHTML=Array.from({length:46},()=>[n()*290+5,n()*280+8,n()]).filter(([x,y])=>!(x>75&&x<225&&y>80&&y<260)).map(([x,y,q])=>`<circle cx="${x}" cy="${y}" r="${.7+q*1.2}"/>`).join('');
 let f=null,last=null;
+// Dipasang juga di dalam iframe, karena fokus pembaca ada di sana
+const esc=e=>{if(e.key=='Escape'&&f)location.hash='etalase'};
 const route=()=>{const id=location.hash.slice(1),a=[...document.querySelectorAll('[data-src]')].find(e=>e.hash=='#'+id);
-if(a){if(f&&last==a)return;f?.remove();f=document.createElement('iframe');f.src=a.dataset.src;f.title=a.dataset.title;f.onload=()=>f&&f.focus();b.append(f);b.querySelector('span').textContent=a.dataset.title;b.hidden=false;document.body.classList.add('buka');last=a}
+if(a){if(f&&last==a)return;f?.remove();f=document.createElement('iframe');f.src=a.dataset.src;f.title=a.dataset.title;f.onload=()=>{if(!f)return;f.focus();try{f.contentWindow.addEventListener('keydown',esc)}catch{}};b.append(f);b.querySelector('span').textContent=a.dataset.title;b.hidden=false;document.body.classList.add('buka');last=a}
 else if(f){f.remove();f=null;b.hidden=true;document.body.classList.remove('buka');last.focus({preventScroll:true})}};
 addEventListener('hashchange',route);route();
-addEventListener('keydown',e=>{if(e.key=='Escape'&&f)location.hash='etalase'});
+addEventListener('keydown',esc);
 if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){const l=$('.logo');addEventListener('pointermove',e=>{l.classList.remove('idle');const q=l.getBoundingClientRect(),x=e.clientX-q.left-q.width*.46,y=e.clientY-q.top-q.height*.22,d=Math.hypot(x,y)||1,k=Math.min(16,d/10);l.style.setProperty('--x',x/d*k+'px');l.style.setProperty('--y',y/d*k+'px')})}
 }</script></body></html>
 
